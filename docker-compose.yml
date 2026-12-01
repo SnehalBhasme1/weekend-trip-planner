@@ -1,0 +1,12 @@
+
+services:
+  trip-planner:
+    build: .
+    container_name: weekend-trip-planner
+    env_file:
+      - .env
+    restart: unless-stopped
+    volumes:
+      - ./logs:/app/logs
+    stdin_open: true
+    tty: true
